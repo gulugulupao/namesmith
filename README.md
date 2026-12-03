@@ -1,8 +1,8 @@
 # 命名工坊 · NameSmith
 
-给绿联 **UGOS Pro** NAS 用的批量重命名工具 —— 先预览，再执行，随时撤销。
+给绿联 **UGOS** NAS 用的批量重命名工具 —— 先预览，再执行，随时撤销。
 
-`v1.0.0` · UGOS Pro / NASync · amd64 + arm64 · 纯本地处理，不上传文件名与内容
+`v1.0.0` · UGOS（pro） · amd64 + arm64 · 纯本地处理，不上传文件名与内容
 
 项目主页：https://gulugulupao.github.io/namesmith/
 
@@ -47,7 +47,7 @@ NAS 里的文件往往是「一堆 `DSC_0001`、`IMG_0002`、`未命名`」，�
 | amd64（x86_64） | [amd64_namesmith_1.0.0.0071.upk](https://gulugulupao.github.io/namesmith/downloads/amd64_namesmith_1.0.0.0071.upk) |
 | arm64（aarch64） | [arm64_namesmith_1.0.0.0071.upk](https://gulugulupao.github.io/namesmith/downloads/arm64_namesmith_1.0.0.0071.upk) |
 
-> 当前版本 **1.0.0.0071**（已在 UGOS Pro 1.22.1.0022 真机上做过覆盖安装验证：预览 / 执行 / 撤销全通过）。安装包同时存放于 `downloads/` 与 [Releases](https://github.com/gulugulupao/namesmith/releases)，两处内容一致、文件名均为短名。
+> 当前版本 **1.0.0.0071**（已在真机上做过覆盖安装验证：预览 / 执行 / 撤销全通过）。安装包同时存放于 `downloads/` 与 [Releases](https://github.com/gulugulupao/namesmith/releases)，两处内容一致、文件名均为短名。
 
 **安装后必须做的一步：授权目录**
 
