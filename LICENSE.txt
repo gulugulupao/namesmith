@@ -1,0 +1,97 @@
+# =====================================================================
+#  NameSmith (命名工坊) V1.0.0 — LICENSE（授权声明）
+#  授权采用 MIT License，并附加保护条款与支持范围声明。
+#  MIT License with additional protection terms and support disclaimer.
+# =====================================================================
+
+MIT License
+
+Copyright (c) 2026 很多问题的小明同学（GitHub @gulugulupao）
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+MIT License 中文对照：
+
+特此授予任何获得本软件及相关文档文件（"软件"）副本的人免费许可，
+可不受限制地处理本软件，包括但不限于使用、复制、修改、合并、出版、
+发行、再许可和/或销售本软件的副本，并允许向被提供本软件的人这样做，
+但须符合以下条件：上述版权声明和本许可声明应包含在本软件的所有副本
+或实质性部分中。本软件按"原样"提供，不提供任何形式的明示或默示担保，
+包括但不限于对适销性、特定用途适用性和不侵权的担保。在任何情况下，
+作者或版权持有人均不对因本软件或本软件的使用或其他交易引起的、
+与之相关的任何索赔、损害或其他责任负责。
+
+----------------------------------------------------------------------
+附加保护条款（Additional Protection Terms）
+----------------------------------------------------------------------
+在 MIT License 授权之上，作者进一步声明如下限制；与 MIT License
+存在冲突时，以本节为准：
+
+1. 署名保留：任何复制、修改或再分发本软件（含网页界面、文档、
+   打包产物 .upk）时，必须保留本版权声明及作者署名
+   （作者：很多问题的小明同学 / GitHub: gulugulupao；
+   绿联社区：浪里小白龙），不得删除或更改。
+
+2. 禁止商用：未经作者书面许可，不得将本软件或其修改版本用于
+   商业销售、SaaS 服务、捆绑收费等任何直接或间接营利性用途。
+
+3. 修改后分发约束：对源码进行修改后，允许以学习交流为目的发布
+   修改版，但不得使用原项目名称（namesmith / 命名工坊）、
+   原图标及相关标识，以免与原始项目造成混淆。
+
+4. 官方渠道声明：本应用的预编译安装包（.upk）仅在作者官方渠道
+   发布——GitHub（gulugulupao/namesmith）与微信公众号
+   「很多问题的小明同学」。作者不对第三方转载、整合、修改后的
+   版本提供任何支持。
+
+----------------------------------------------------------------------
+支持范围与免责声明（Support Scope & Disclaimer）
+----------------------------------------------------------------------
+NameSmith（命名工坊）属于社区提供的辅助工具，与绿联（UGREEN）
+官方无关，不属于官方功能，亦非任何硬件厂商的官方产品。
+
+风险提示：本应用会批量修改文件名。重命名操作可能导致文件排序、
+索引或依赖原文件名的脚本失效；极端情况下（断电、存储异常）可能
+造成数据不一致。安装使用即视为已充分知悉上述风险，并自行承担
+全部后果。
+
+· 作者仅对本仓库（gulugulupao/namesmith）官方发布的最新版本
+  提供社区级支持（GitHub Issues）。
+· 作者不承诺本应用与任何特定固件版本、特定机型 100% 兼容；
+  不同固件与设备环境可能存在差异，请以实际测试为准。
+· 应用内置「整批撤销」与最近 100 批历史，但该机制不构成任何
+  形式的明示或默示担保；卸载应用会同时清除历史记录，需要留档
+  请先导出 JSON。
+· 在系统上安装并使用本应用时，出现的任何文件、数据、兼容性及
+  其他问题，均应由用户自行承担；如与您的系统环境不兼容，
+  请及时卸载并恢复原状。
+· 请勿将本应用用于数据重要性超过其可承受范围的场景；执行批量
+  重命名前请务必先在少量测试目录预览，并对关键数据保留独立备份。
+
+----------------------------------------------------------------------
+第三方组件许可说明（Third-party components）
+----------------------------------------------------------------------
+· 本应用为 UGOS Pro 原生应用，不捆绑第三方运行时；所依赖的库按
+  其各自许可证分发，版权归各自所有者，作者不对其提供任何担保。
+· 本仓库自身文档遵循上述 MIT License + 附加保护条款授权。
+· 预编译 .upk 安装包遵循同一许可证。
+
+═══════════════════════════════════════════════════════════════
+NameSmith (命名工坊) V1.0.0 · © 2026 很多问题的小明同学 · GitHub @gulugulupao
+═══════════════════════════════════════════════════════════════
