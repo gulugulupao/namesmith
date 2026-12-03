@@ -211,8 +211,8 @@ __GALLERY__
     <p class="lead">适用于绿联 NASync 系列（UGOS Pro）。从应用中心安装，或手动上传安装包。</p>
     <table>
       <tr><th style="width:120px">架构</th><th>安装包</th><th style="width:150px">大小</th></tr>
-      <tr><td>amd64（x86_64）</td><td><a href="./downloads/amd64_namesmith_1.0.0.0069.upk">amd64_namesmith_1.0.0.0069.upk</a></td><td>2.07 MB</td></tr>
-      <tr><td>arm64（aarch64）</td><td><a href="./downloads/arm64_namesmith_1.0.0.0069.upk">arm64_namesmith_1.0.0.0069.upk</a></td><td>1.80 MB</td></tr>
+      <tr><td>amd64（x86_64）</td><td><a href="./downloads/amd64_namesmith_1.0.0.0070.upk">amd64_namesmith_1.0.0.0070.upk</a></td><td>2.07 MB</td></tr>
+      <tr><td>arm64（aarch64）</td><td><a href="./downloads/arm64_namesmith_1.0.0.0070.upk">arm64_namesmith_1.0.0.0070.upk</a></td><td>1.80 MB</td></tr>
     </table>
     <h3>安装后必须做的一步：授权目录</h3>
     <p>应用运行在隔离账号下，只能看到被授权的文件夹。</p>
