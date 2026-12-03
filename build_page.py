@@ -55,8 +55,8 @@ HTML = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>命名工坊 NameSmith · UGOS Pro 批量重命名</title>
-<meta name="description" content="命名工坊 NameSmith：为绿联 UGOS Pro NAS 打造的批量重命名工具。模板 / 规则 / 快速替换三种方式，先预览再执行，整批可撤销，所有处理都在本地完成。" />
+<title>命名工坊 NameSmith · UGOS 批量重命名</title>
+<meta name="description" content="命名工坊 NameSmith：为绿联 UGOS NAS 打造的批量重命名工具。模板 / 规则 / 快速替换三种方式，先预览再执行，整批可撤销，所有处理都在本地完成。" />
 <style>
   :root{--tx:#101820;--tx2:#4d5a67;--tx3:#8694a3;--line:#e4e9ef;--bg:#f7f9fc;--card:#fff;--accent:#2563eb;--accent2:#38bdf8;--dark:#0f172a}
   *{box-sizing:border-box}
@@ -133,10 +133,10 @@ HTML = """<!DOCTYPE html>
     </div>
     <div style="flex:1;min-width:260px">
       <h1>命名工坊 · NameSmith</h1>
-      <p class="tag">给绿联 UGOS Pro NAS 用的批量重命名工具 —— 先预览，再执行，随时撤销。</p>
+      <p class="tag">给绿联 UGOS NAS 用的批量重命名工具 —— 先预览，再执行，随时撤销。</p>
       <div class="badges">
         <span class="badge">版本 <b>1.0.0</b></span>
-        <span class="badge">平台 <b>UGOS Pro / NASync</b></span>
+        <span class="badge">平台 <b>UGOS（pro）</b></span>
         <span class="badge">架构 <b>amd64 · arm64</b></span>
         <span class="badge">权限 <b>仅本地文件</b></span>
         <span class="badge">不上传 <b>文件名与内容</b></span>
@@ -183,7 +183,7 @@ HTML = """<!DOCTYPE html>
 <section id="shots">
   <div class="wrap">
     <h2>界面截图</h2>
-    <p class="lead">全部取自真实设备（UGOS Pro 1.22.x，1360–1440 宽与 430 宽手机视口）。</p>
+    <p class="lead">全部为真机实测图。</p>
     <div class="gallery">
 __GALLERY__
     </div>
@@ -208,7 +208,7 @@ __GALLERY__
 <section id="download">
   <div class="wrap">
     <h2>安装</h2>
-    <p class="lead">适用于绿联 NASync 系列（UGOS Pro）。从应用中心安装，或手动上传安装包。</p>
+    <p class="lead">适用于绿联 NAS（UGOS 系统）。从应用中心安装，或手动上传安装包。</p>
     <table>
       <tr><th style="width:120px">架构</th><th>安装包</th><th style="width:150px">大小</th></tr>
       <tr><td>amd64（x86_64）</td><td><a href="./downloads/amd64_namesmith_1.0.0.0071.upk">amd64_namesmith_1.0.0.0071.upk</a></td><td>2.07 MB</td></tr>
