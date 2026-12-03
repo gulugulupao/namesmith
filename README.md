@@ -44,10 +44,10 @@ NAS 里的文件往往是「一堆 `DSC_0001`、`IMG_0002`、`未命名`」，�
 
 | 架构 | 安装包 |
 |:--|:--|
-| amd64（x86_64） | [amd64_namesmith_1.0.0.0070.upk](https://gulugulupao.github.io/namesmith/downloads/amd64_namesmith_1.0.0.0070.upk) |
-| arm64（aarch64） | [arm64_namesmith_1.0.0.0070.upk](https://gulugulupao.github.io/namesmith/downloads/arm64_namesmith_1.0.0.0070.upk) |
+| amd64（x86_64） | [amd64_namesmith_1.0.0.0071.upk](https://gulugulupao.github.io/namesmith/downloads/amd64_namesmith_1.0.0.0071.upk) |
+| arm64（aarch64） | [arm64_namesmith_1.0.0.0071.upk](https://gulugulupao.github.io/namesmith/downloads/arm64_namesmith_1.0.0.0071.upk) |
 
-> 当前版本 **1.0.0.0070**（已在 UGOS Pro 1.22.1.0022 真机上做过覆盖安装验证：预览 / 执行 / 撤销全通过）。安装包同时存放于 `downloads/` 与 [Releases](https://github.com/gulugulupao/namesmith/releases)，两处内容一致、文件名均为短名。
+> 当前版本 **1.0.0.0071**（已在 UGOS Pro 1.22.1.0022 真机上做过覆盖安装验证：预览 / 执行 / 撤销全通过）。安装包同时存放于 `downloads/` 与 [Releases](https://github.com/gulugulupao/namesmith/releases)，两处内容一致、文件名均为短名。
 
 **安装后必须做的一步：授权目录**
 
