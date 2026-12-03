@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>命名工坊 · 用户许可协议</title>
+<style>
+  :root{--tx:#16202b;--tx2:#5b6672;--tx3:#8b959f;--line:#e5e9ee;--bg:#f6f8fb;--card:#fff;--accent:#2563eb}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.75 "Microsoft YaHei","PingFang SC",system-ui,-apple-system,sans-serif}
+  .wrap{max-width:860px;margin:0 auto;padding:28px 20px 56px}
+  header.top{display:flex;align-items:center;gap:12px;padding:6px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+  .logo{width:38px;height:38px;border-radius:10px;background:#1f2937;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+  h1{font-size:21px;margin:0}
+  .sub{color:var(--tx3);font-size:13px;margin-top:2px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:16px;box-shadow:0 4px 16px #0b122013}
+  h2{font-size:16px;margin:0 0 10px}
+  h3{font-size:14px;margin:16px 0 6px;color:var(--tx)}
+  p{margin:8px 0;color:var(--tx2)}
+  ul,ol{margin:8px 0 8px 20px;color:var(--tx2)}
+  li{margin:4px 0}
+  code{background:#eef2f7;border-radius:5px;padding:1px 6px;font-size:13px;font-family:Consolas,monospace;color:#28405c}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  .links a{display:inline-block;padding:7px 14px;border:1px solid var(--line);border-radius:999px;color:var(--accent);text-decoration:none;font-size:13px;background:#fff}
+  .links a:hover{border-color:#bfd3fb;background:#f2f7ff}
+  .qr{display:flex;justify-content:center;padding:6px 0 2px}
+  .qr img{width:100%;max-width:520px;border-radius:12px;border:1px solid var(--line)}
+  .cap{text-align:center;color:var(--tx3);font-size:13px;margin-top:10px}
+  .note{background:#fff8e6;border:1px solid #f2e2b8;border-radius:10px;padding:12px 14px;color:#8a6a1f;font-size:13.5px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);color:var(--tx2)}
+  th{color:var(--tx3);font-weight:500;font-size:12.5px}
+  td a{color:var(--accent);text-decoration:none}
+  footer{margin-top:22px;color:var(--tx3);font-size:12.5px;text-align:center;line-height:1.9}
+  @media (max-width:560px){ .wrap{padding:20px 14px 44px} .card{padding:16px;border-radius:12px} h1{font-size:19px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+        <path d="M6 9h8M6 12h11M6 15h6" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/>
+        <circle cx="18" cy="9" r="1.6" fill="#38bdf8"/>
+      </svg>
+    </div>
+    <div>
+      <h1>命名工坊 · 用户许可协议</h1>
+      <div class="sub">NameSmith · EULA</div>
+    </div>
+  </header>
+
+  <div class="card">
+    <h2>用户许可协议</h2>
+    <p>更新日期：2026 年 12 月 3 日</p>
+    <h3>授权范围</h3>
+    <p>本应用授权你在自己的 UGOS Pro 设备上安装并使用，用于管理你拥有合法处置权的文件。</p>
+    <h3>使用责任</h3>
+    <p>批量改名属于对文件系统的写操作。请务必在预览界面确认结果后再执行，并保留重要数据的备份。</p>
+    <p>应用会在执行前重新扫描一次磁盘真实状态，且默认开启"冲突自动加序号，绝不覆盖已有文件"，但异常情况（如执行过程中断电、外部程序同时改动文件）仍可能导致部分文件未被改名。</p>
+    <h3>免责</h3>
+    <p>本应用按"现状"提供。因使用本应用导致的文件命名变化，可通过「历史 → 撤销」恢复；对不可恢复的数据损失，作者不承担连带责任。</p>
+    <h3>第三方组件</h3>
+    <p>后端使用 Go 标准库，无第三方运行时依赖；前端为原生 HTML/CSS/JS，未引入任何框架或 CDN 资源。</p>
+  </div>
+
+  <footer>
+    © 2026 浪里小白龙 · 命名工坊 NameSmith<br />
+    所有文件处理均在你的 NAS 本地完成，不上传文件名、路径或文件内容
+  </footer>
+</div>
+</body>
+</html>

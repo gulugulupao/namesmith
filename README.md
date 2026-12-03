@@ -1,74 +1,94 @@
-# 命名工坊 / NameSmith
+# 命名工坊 · NameSmith
 
-UGOS Pro 原生应用 · 批量重命名与规则归档 · **v1.0.0 (build 0069)**
+给绿联 **UGOS Pro** NAS 用的批量重命名工具 —— 先预览，再执行，随时撤销。
 
-先预览、再执行、可一键撤销；绝不覆盖已有文件；所有处理都在 NAS 本地完成。
+`v1.0.0` · UGOS Pro / NASync · amd64 + arm64 · 纯本地处理，不上传文件名与内容
 
-作者：很多问题的小明同学（GitHub @gulugulupao）／浪里小白龙（绿联社区）
+项目主页：https://gulugulupao.github.io/namesmith/
 
-## 下载安装
+[功能介绍](https://gulugulupao.github.io/namesmith/) ｜ [帮助文档](https://gulugulupao.github.io/namesmith/support.html) ｜ [隐私政策](https://gulugulupao.github.io/namesmith/privacy.html) ｜ [用户许可协议](https://gulugulupao.github.io/namesmith/eula.html) ｜ [更新记录](https://gulugulupao.github.io/namesmith/changelog.html)
 
-| 架构 | 安装包 | 适用设备 |
-|:--|:--|:--|
-| amd64 (x86_64) | [`amd64_nasync_com.clstudio.namesmith_1.0.0.0069.upk`](https://github.com/gulugulupao/namesmith/releases/download/v1.0.0.0069/amd64_nasync_com.clstudio.namesmith_1.0.0.0069.upk) | Intel/AMD 处理器机型 |
-| arm64 (aarch64) | [`arm64_nasync_com.clstudio.namesmith_1.0.0.0069.upk`](https://github.com/gulugulupao/namesmith/releases/download/v1.0.0.0069/arm64_nasync_com.clstudio.namesmith_1.0.0.0069.upk) | ARM 处理器机型 |
+---
 
-[→ 全部版本与历史构建](https://github.com/gulugulupao/namesmith/releases)
+## 它解决什么问题
 
-安装：下载对应架构的 `.upk` → 绿联 NAS 应用中心 → 手动安装 / 本地安装 → 选择该文件。
+NAS 里的文件往往是「一堆 `DSC_0001`、`IMG_0002`、`未命名`」，按日期、按剧集、按项目重新组织一次，手动改名会非常痛苦。
 
-最低固件版本：`1.13.0.0000`。应用 ID：`com.clstudio.namesmith`，服务端口 `21010`。
+命名工坊把这件事拆成三步：**选目录 → 定规则 → 看预览**。所有名字变化在执行前就能逐条看到，执行后可以整批撤销；默认"冲突自动加序号，绝不覆盖已有文件"。
 
-## 安装后必须做的一步：授权目录
+## 界面
 
-应用运行在隔离账号下，**只能看到被授权的文件夹**。
+| 主界面 | 规则模式 |
+|:--|:--|
+| ![主界面](./assets/01-main.jpg) | ![规则模式](./assets/02-rules.jpg) |
 
-控制面板 → 关于本机 → 应用 → 命名工坊 → 可访问文件夹 → 新增
+| 快速替换 | 执行结果（可撤销） |
+|:--|:--|
+| ![快速替换](./assets/03-quick.jpg) | ![执行结果](./assets/04-result.jpg) |
 
-（也可以：应用中心 → 命名工坊 → 更多 → 配置 → 新增可访问文件夹）
+| 手机端列表 | 手机端规则抽屉 |
+|:--|:--|
+| ![手机端列表](./assets/05-mobile-list.jpg) | ![手机端抽屉](./assets/06-mobile-drawer.jpg) |
 
-不授权时，目录选择器里只会看到系统目录，界面会提示授权入口。
+## 核心特性
 
-## 三步用法
+- **三种改名方式**：模板（`{date}-{index:3}-{name}`）、规则（序号/日期/前后缀自由组合）、快速替换（只换其中一段）
+- **逐条预览**：原文件名与新文件名并排，差异高亮；状态分为 可改名 / 冲突 / 跳过 / 无效
+- **整批撤销**：每次执行生成批次，结果页一键撤销，历史保留最近 100 批并可导出
+- **绝不覆盖**：目标名已存在时自动加 `_1`、`_2`；`#recycle`、`@snapshot`、`@eaDir` 自动排除
+- **分页与自定义条数**：每页 10 / 15 / 30 / 50 / 100 / 全部，可自定义并记住
+- **递归与目录感知**：可选包含子目录（深度上限 16 层），支持按子目录分别编号、`{parent}` 取子目录名
+- **本地优先**：扫描、改名、撤销记录全部在本机完成，无外部网络请求
 
-1. 点目录框右侧「…」选择文件夹（或直接输入绝对路径后回车）；
-2. 选规则：模板 / 规则 / 快速替换 三选一，右侧实时显示「原文件名 → 新文件名」；
-3. 点「执行重命名」→ 确认 → 完成，可随时整批撤销。
+## 安装
 
-## 三种规则模式
+| 架构 | 安装包 |
+|:--|:--|
+| amd64（x86_64） | [amd64_namesmith_1.0.0.0069.upk](https://gulugulupao.github.io/namesmith/downloads/amd64_namesmith_1.0.0.0069.upk) |
+| arm64（aarch64） | [arm64_namesmith_1.0.0.0069.upk](https://gulugulupao.github.io/namesmith/downloads/arm64_namesmith_1.0.0.0069.upk) |
 
-| 模式 | 用途 | 例子 |
-|:--|:--|:--|
-| 模板 | 控制整体结构 | `{date}-{index:3}-{name}` → `20261203-001-IMG_0002.jpg` |
-| 规则 | 面板里勾选组合 | 序号(补零3位) + 日期 + 原名 |
-| 快速替换 | 只换其中一段 | 查找 `DSC` 替换 `旅行` → `旅行_0002.jpg` |
+> 安装包随仓库存放于 `downloads/`，也可在 [Releases](https://github.com/gulugulupao/namesmith/releases) 下载历史构建（Release 里用的是带应用 ID 的长文件名，内容相同）。
 
-可用令牌：`{name}` `{date}` `{index}` `{index:3}` `{parent}` `{exif.camera}`
+**安装后必须做的一步：授权目录**
 
-## 冲突、跳过与无效
+> 控制面板 → 关于本机 → 应用 → 命名工坊 → 可访问文件夹 → 新增
 
-- **冲突**：目标名已存在 → 默认自动加 `_1`、`_2`；也可设为「跳过」
-- **跳过**：算出来和原名一样，不改
-- **无效**：超过 255 字节、或含文件名非法字符
-- 系统目录 `#recycle` `@snapshot` `@eaDir` 与隐藏目录会**自动排除**
+应用运行在隔离账号下，未授权时目录选择器里只能看到 `@appdata`、`@appcache` 这类系统目录。
 
-## 撤销与历史
+## 技术栈
 
-- 每次执行生成一个批次，可在结果页直接撤销；
-- 顶部「历史」可看最近 **100 批**，支持整批撤销与导出 JSON；
-- **卸载应用会连同历史一起删除**，需要留档请先导出。
+- 后端：**Go**（标准库，静态编译，无第三方运行时依赖）
+- 前端：**原生 HTML / CSS / JavaScript**（无框架、无构建链、无 CDN）
+- 打包：`ugcli pack`（UGOS UPK，双架构签名包）
+
+## 构建
+
+```bash
+make build BUILD=1   # 编译 amd64 + arm64
+make perm            # 修正文件权限（目录 0755 / 文件 0644 / 二进制 0755）
+make check           # ugcli check
+make pack BUILD=1    # 出安装包到 build_dir/pkgs/upk/
+```
+
+## 仓库结构
+
+```
+app-namesmith/
+├─ project.yaml          应用清单（版本 / 架构 / 权限 / 启动命令）
+├─ Makefile              build · perm · check · pack
+├─ backend/              Go 源码（main / browse / rules / metrics）
+├─ rootfs_common/www/    前端（index.html / style.css / app.js / i18n.js）
+└─ rootfs_{amd64,arm64}/bin/namesmith_serv
+```
 
 ## 隐私
 
-- 不采集、不上传文件名、路径或文件内容；
-- 无外部网络请求，前端不加载任何 CDN 资源；
-- 本地计数器仅保存在应用数据目录。
+应用不采集、不上传文件名、文件夹路径或文件内容；不含统计 SDK；界面资源随安装包提供，不加载任何 CDN。
 
-## 支持与反馈
+改名记录写在本机 `/volume1/@appdata/com.clstudio.namesmith/batches`，仅用于撤销；卸载应用会一并删除，需要留档可在「历史」里导出 JSON。
 
-- GitHub Issues：<https://github.com/gulugulupao/namesmith/issues>
-- 绿联社区：<https://club.ugnas.com>
+## 联系
 
-本应用为社区作品，与绿联官方无关。使用前请自行备份重要数据；批量重命名属于高风险操作，请先在少量测试目录上预览确认。
+微信公众号：**很多问题的小明同学**（扫码见 [帮助文档](https://gulugulupao.github.io/namesmith/support.html)）
 
-授权条款见 [LICENSE.txt](LICENSE.txt)。
+作者：浪里小白龙 · 授权条款见 [LICENSE.txt](./LICENSE.txt)
